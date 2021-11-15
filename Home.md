@@ -6,7 +6,8 @@
 [Live Site Placeholder](https://github.com/87danielbradley/EcoRoute)
 
 ## EcoRoute Design Documents
-- [MVP list](https://github.com/87danielbradley/EcoRoute/wiki/MVP-List)
+- [Functionality & MVP](https://github.com/87danielbradley/EcoRoute/wiki/MVP-List)
+- [Technologies and Technical Challenges](https://github.com/87danielbradley/EcoRoute/wiki/MVP-List)
 - [Schema](https://github.com/87danielbradley/EcoRoute/wiki/Schema)
 - [Sample State](https://github.com/87danielbradley/EcoRoute/wiki/Sample-State)
 - [Frontend routes and components](https://github.com/87danielbradley/EcoRoute/wiki/Frontend-Routes-and-Components)
