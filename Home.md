@@ -1,6 +1,7 @@
-Welcome to the EcoRoute wiki!
+# Background and Overview
 
-Built with the MERN stack, EcoRoute addresses the age-old question of, “Where should we meet?” while also providing a tool to help people plan out a busy day of errands.  
+## Welcome to the EcoRoute wiki!
+- Built with the MERN stack, EcoRoute addresses the age-old question of, “Where should we meet?” while also providing a tool to help people plan out a busy day of errands.  
 
 [Live Site Placeholder](https://github.com/87danielbradley/EcoRoute)
 
