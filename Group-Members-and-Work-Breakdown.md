@@ -11,7 +11,7 @@
 - User Auth
 
 ## 11/15
-- Micky: Frontend Events & General Styling
+- Mickey: Frontend Events & General Styling
 - Daniel: Backend Chat/Comment & MapBox setup 
 - Tyler: Frontend Components & Backend Flex
 - Sydney: Backend Events & MapBox setup 
@@ -23,13 +23,13 @@
 - Sydney: Backend Friends & MapBox Functionality
 
 ## 11/17
-- Micky: Styling
+- Mickey: Styling
 - Daniel: Backend
 - Tyler: Styling
 - Sydney: Backend
 
 ## 11/18
-- Micky: panic
+- Mickey: panic
 - Daniel: panic
 - Tyler: panic
 - Sydney:  panic
