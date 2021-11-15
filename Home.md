@@ -7,8 +7,5 @@
 
 ## EcoRoute Design Documents
 - [Functionality & MVP](https://github.com/87danielbradley/EcoRoute/wiki/MVP-List)
-- [Technologies and Technical Challenges](https://github.com/87danielbradley/EcoRoute/wiki/MVP-List)
-- [Schema](https://github.com/87danielbradley/EcoRoute/wiki/Schema)
-- [Sample State](https://github.com/87danielbradley/EcoRoute/wiki/Sample-State)
-- [Frontend routes and components](https://github.com/87danielbradley/EcoRoute/wiki/Frontend-Routes-and-Components)
-- [Backend routes](https://github.com/87danielbradley/EcoRoute/wiki/Backend-Routes)
+- [Technologies and Technical Challenges](https://github.com/87danielbradley/EcoRoute/wiki/Technologies-and-Technical-Challenges)
+- [Group Members and Work Breakdown](https://github.com/87danielbradley/EcoRoute/wiki/Group-Members-and-Work-Breakdown)
