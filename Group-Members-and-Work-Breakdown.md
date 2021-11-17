@@ -1,35 +1,34 @@
 # Team Members
-- Mickey Addai: Frontend/Flex
+- Mickey Addai: Frontend
 - Daniel Bradley: Backend
 - Tyler Koh: Frontend
-- Sydney Parsons: Backend/Flex
+- Sydney Parsons: Backend
 
 # Work Breakdown
 ## 11/13 - 11/14
-- MERN curriculum
 - Basic Frontend Setup
 - User Auth
 
 ## 11/15
-- Mickey: Frontend Events & General Styling
-- Daniel: Backend Chat/Comment & MapBox setup 
+- Mickey: Frontend Design & Initial Styling
+- Daniel: Backend Chat/Comment & MapBox Setup 
 - Tyler: Frontend Components & Backend Flex
-- Sydney: Backend Events & MapBox setup 
+- Sydney: Backend Events & MapBox Setup 
 
 ## 11/16
-- Micky: Wrap Up Components & Backend Flex
-- Daniel: Backend Friends & MapBox Functionality
-- Tyler: Wrap Up Components & Backend Flex
-- Sydney: Backend Friends & MapBox Functionality
+- Micky: Frontend Components & Integration
+- Daniel: MapBox Functionality (Markers & Controls)
+- Tyler: Backend Friends & Flex
+- Sydney: MapBox Functionality (Geocoding) & Integration
 
 ## 11/17
-- Mickey: Styling
-- Daniel: Backend
-- Tyler: Styling
-- Sydney: Backend
+- Mickey: Styling & Complete Integration
+- Daniel: Incorporate Events into MapBox
+- Tyler: Styling & Complete Integration
+- Sydney: Incorporate Users into MapBox
 
-## 11/18
-- Mickey: panic
-- Daniel: panic
-- Tyler: panic
-- Sydney:  panic
+## 11/18 (Heroku Push) 
+- Mickey: Finalize Design & Functionality
+- Daniel: Route Optimization & Flex
+- Tyler: Finalize Design & Functionality
+- Sydney: Route Optimization & Flex
